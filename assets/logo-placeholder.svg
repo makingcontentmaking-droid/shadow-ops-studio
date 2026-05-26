@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" fill="none">
+  <!-- Logo icon mark placeholder (hexagon/shield shape) -->
+  <rect x="2" y="6" width="28" height="28" rx="6" fill="#e94560" />
+  <path d="M9 20L13 16L17 20L13 24L9 20Z" fill="#0f0f1a" />
+  <path d="M13 14L17 18L13 22L9 18L13 14Z" fill="#fff" opacity="0.9" />
+
+  <!-- Brand name -->
+  <text x="36" y="24" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#eaeaea" letter-spacing="-0.3">
+    Shadow Ops
+  </text>
+  <text x="36" y="36" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#9999b3" letter-spacing="1.5">
+    STUDIO
+  </text>
+</svg>
